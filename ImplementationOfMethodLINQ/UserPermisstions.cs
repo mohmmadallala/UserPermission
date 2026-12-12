@@ -121,4 +121,9 @@ public class UserPermissions<T>
         }
         return new string(chars);
     }
+    public string GetNamePermission(int index)
+    {
+        var values = Enum.GetValues(typeof(T));
+        return values.GetValue(index).ToString() ;
+    }
 }
